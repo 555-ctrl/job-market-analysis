@@ -1,6 +1,6 @@
 # 数据分析师招聘市场分析
 
-通过Kaggle上的Data Analyst Job Postings数据集（https://www.kaggle.com/datasets/lukebarousse/data-analyst-job-postings-google-search），从清洗招聘信息开始，按三表结构存进MySQL，跑统计和图表，最后用FastAPI把结果包成接口。项目初衷是用量化方式梳理数据分析岗位的真实需求、薪资水平与就业趋势，同时串联Python、SQL相关知识点。
+通过Kaggle上的Data Analyst Job Postings数据集 (https://www.kaggle.com/datasets/lukebarousse/data-analyst-job-postings-google-search) ，从清洗招聘信息开始，按三表结构存进MySQL，跑统计和图表，最后用FastAPI把结果包成接口。项目初衷是用量化方式梳理数据分析岗位的真实需求、薪资水平与就业趋势，同时串联Python、SQL相关知识点。
 
 脚本按`01`到`04`编号，顺序执行即可。MySQL是可选的。
 
