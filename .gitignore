@@ -32,3 +32,12 @@ Thumbs.db
 # 编辑器备份文件
 ~*
 *#
+
+# Java Web 模块
+web/JobMarketWeb/src/db.properties
+web/JobMarketWeb/WebContent/WEB-INF/classes/
+web/JobMarketWeb/WebContent/WEB-INF/lib/*.jar
+web/JobMarketWeb/*.war
+web/JobMarketWeb/build/
+job_market.sql
+*.sql.gz
